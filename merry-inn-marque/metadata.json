@@ -1,0 +1,6 @@
+{
+  "name": "Merry Inn Marque",
+  "description": "Premium Marquee & Event Rental Services providing high-quality wedding tents, event canopies, stage setups, and seating arrangements.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
